@@ -25,65 +25,10 @@
         <li>
           <a href="Sauces.html">Sauces</a>
         </li>
-        <li>
-          <a href="Side Orders.html">Side Orders</a>
-        </li>
       </ul>
     </nav>
-
-    <h3>Home Page</h3>
-
-    <h2>Welcome to Pizza As You Want!!!</h2>
-    <img src="" />
-
-    <div class="contain">
-      <div class="prod_box">
-        <div class="prod_pic">
-          <img src="img/Pizza Homepage.png" />
-        </div>
-        <!--close prod pic-->
-
-        <div class="prod_price">
-          <h3>Margherita Pizza</h3>
-          <h3>£10.00</h3>
-        </div>
-        <!--close prod_price-->
-      </div>
-      <!--first prod_box-->
-      <!---------------------------------->
-      <div class="prod_box">
-        <div class="prod_pic">
-          <img src="img/pepperoni pizza.png" />
-        </div>
-        <!--close prod pic-->
-
-        <div class="prod_price">
-          <h3>Pepperoni Pizza</h3>
-          <h3>£9.00</h3>
-        </div>
-        <!--close prod_price-->
-      </div>
-      <!--first prod_box-->
-      <!---------------------------------->
-      <div class="prod_box">
-        <div class="prod_pic">
-          <img src="img/Vegan pizza.png" />
-        </div>
-        <!--close prod pic-->
-
-        <div class="prod_price">
-          <h3>Vegatarian</h3>
-          <h3>£10.00</h3>
-        </div>
-        <!--close prod_price-->
-      </div>
-      <!--first prod_box-->
-      <!---------------------------------->
-    </div>
-    <!--contain-->
-    <h4>&copy; Pizza as You want 2024</h4>
   </body>
-</html>
+
 
     
     
