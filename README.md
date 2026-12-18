@@ -17,9 +17,6 @@
           <a href="Desserts.html">Desserts</a>
         </li>
         <li>
-          <a href="contact.html">contact</a>
-        </li>
-        <li>
           <a href="Offers.html">Offers</a>
         </li>
         <li>
