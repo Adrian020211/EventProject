@@ -22,6 +22,7 @@
         <li>
           <a href="Sauces.html">Sauces</a>
         </li>
+        <h1>Features</h1>
       </ul>
     </nav>
   </body>
