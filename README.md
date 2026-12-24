@@ -23,7 +23,8 @@
           <a href="Sauces.html">Sauces</a>
         </li>
         <h1>Features</h1>
-        <b>View event registration fee</b><p> This will be needed to display if any of the events are free or a person will have to pay for that certain event</p>
+        <b>View event registration fee</b>
+        <p> This will be needed to display if any of the events are free or a person will have to pay for that certain events</p>
         <b>
       </ul>
     </nav>
