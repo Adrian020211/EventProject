@@ -67,9 +67,6 @@
             <td>Alan Turing</td>
             <td>Anything to do with computing</td>
             
-          </tr>
-          </ul>
-  </body>
 
 
     
