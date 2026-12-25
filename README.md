@@ -45,7 +45,8 @@
         <b>Booking fee</b>
         <p>There would need to be a record for the programme to be able to know which events have a fee and some events that don't have a fee</p>
         <h1>Booking program records<h1>
-          <p>This section of the Booking program is to make sure it can be able to store records of all the events that have been booked which student have booked an event on the registration form and they can be able to see which students have paid for events that they want to see and which students have not paid for the event that they want to see. When students are needed to complete the form they are needed to fill every section to make sure that they confirm their booking on time.   </p>
+          
+          <p>This section of the Booking program is to make sure it can be able to store records of all the events that have been booked which student have booked an event on the registration form and they can be able to see which students have paid for events that they want to see and which students have not paid for the event that they want to see. When students are needed to complete the form they are needed to fill every section to make sure that they confirm their booking on time.</p>
       </ul>
     </nav>
   </body>
