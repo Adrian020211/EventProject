@@ -66,6 +66,10 @@
             <td>1000</td>
             <td>Alan Turing</td>
             <td>Anything to do with computing</td>
+          </nav>
+        </table>
+        </ul>
+     </body>
             
 
 
