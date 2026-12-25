@@ -50,7 +50,10 @@
           <tr>
             <th>EventID</th>
             <th>EventName</th>
+            <th>StudentName</th>
             <th>EventFee</th>
+            <th>EventLocation</th>
+            <th>EventCapcitity</th>
             <th>OrganiserName</th>
             <th>Description</th>
           </tr>
