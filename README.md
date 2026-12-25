@@ -68,6 +68,7 @@
             <td>Anything to do with computing</td>
             
           </tr>
+          </table>
       </ul>
     </nav>
   </body>
