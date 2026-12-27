@@ -8,12 +8,6 @@
           <a href="index.html">Home</a>
         </li>
         <li>
-          <a href="Drinks.html">Drinks</a>
-        </li>
-        <li>
-          <a href="Pizzas.html">Pizzas</a>
-        </li>
-        <li>
           <a href="Desserts.html">Desserts</a>
         </li>
         <li>
