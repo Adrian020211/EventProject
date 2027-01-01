@@ -29,15 +29,6 @@ try:
 except FileNotFoundError:
     print("Error: The file was not found.")
 
-except PermissionError:
-    print("Error: permission denied.")
-
-except IndexError:
-    print("Error: A record contains missing fields.")
-
-except UnicodeDecodeError:
-    print("Error: Unable to decode the file.")
-
 except Exception as e:
     print("Unexpected error:", e)
 
